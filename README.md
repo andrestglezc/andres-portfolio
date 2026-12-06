@@ -48,18 +48,11 @@ Version 1 was a faithful Windows 98 clone. Version 2 keeps the idea (a computer 
 ## Where things live
 
 ```
-src/lib/content.ts     every word on the site in English (profile, case studies, skills, experience)
-src/lib/content.es.ts  the same content in Spanish
-src/lib/strings.ts     interface strings in both languages
-src/os/                the OS: store, app registry, windows, dock, top bar, boot, palette, recruiter mode
-src/apps/              one file per app
-src/mobile/            the phone layout
-src/app/globals.css    tokens, themes and all component styles
-src/app/api/visits/    the visitor counter
-tools/resume/          HTML source for public/resume.pdf
+src/os/     the OS: windows, dock, top bar, palette, boot
+src/apps/   one file per app
+src/lib/    site content and interface strings (EN + ES)
+src/mobile/ the phone layout
 ```
-
-To add a case study: add an entry to `caseStudies` and its key to `caseStudyOrder` in `content.ts`, then add the Spanish version in `content.es.ts`. The Work app, palette, recruiter page and phone layout pick it up. To show it in the desktop fan, add it to `featuredOrder` (8 fit).
 
 ## Run locally
 
@@ -90,9 +83,8 @@ Version 1 went from concept to deployed site in a single Claude Code session. Ve
 Product UX/AI Designer  
 Senior UX Technical Consultant @ Perficient · Founder @ TheMiraiLab
 
-- 🌐 [atgc.design](https://atgc.design)
+- 🌐 [atgc.design](https://www.atgc.design) (say hi through the Contact app)
 - 💼 [linkedin.com/in/andres-gonzalez-ux](https://linkedin.com/in/andres-gonzalez-ux)
-- ✉️ andres.t.glez.c@gmail.com
 - 📍 Santiago, Chile · Open to remote
 
 ---
