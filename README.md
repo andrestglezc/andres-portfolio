@@ -2,6 +2,8 @@
 
 > A custom desktop OS in the browser, used as a portfolio. The wallpaper is the landing page and every case study is a window.
 
+![Nostalgia OS 2 desktop with the README note open over the About window](docs/readme-hero.png)
+
 **Live:** [atgc.design](https://www.atgc.design)
 
 ---
